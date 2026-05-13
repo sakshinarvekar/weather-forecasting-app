@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #f5f7fa;
+  color: #222;
+  font-size: 20px;
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+}
+
+input, button {
+  padding: 10px;
+  margin: 5px 0;
+  width: 100%;
+  font-size: 16px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  padding: 8px;
+  background: #f0f0f0;
+  border-bottom: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.forecast, .hourly {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.day {
+  margin-bottom: 10px;
+}
+
+.hourly-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+}
+
+.scroll-btn {
+  background: #e0e0e0;
+  border: none;
+  padding: 8px 12px;
+  font-size: 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  height: 100px;
+  width: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hour-scroll {
+  display: flex;
+  overflow-x: auto;
+  gap: 12px;
+  padding: 10px 0;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.hour-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.hour-box {
+  flex: 0 0 auto;
+  width: 70px;
+  padding: 12px;
+  background: #ffffff;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  scroll-snap-align: start;
+  transition: background 0.3s ease;
+}
+
+.hour-box.now {
+  background: #e0f0ff;
+}
+
+.hour-label {
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.hour-icon {
+  font-size: 25px;
+  margin: 4px 0;
+}
+
+.hour-temp {
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.hour-feels {
+  font-size: 14px;
+  color: #555;
+}
+
+/* App-specific styles */
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
